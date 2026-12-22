@@ -45,6 +45,7 @@ const NAV_LINKS = [
   { label: 'Home', href: 'index.html', key: 'home' },
   { label: 'Styles & Capabilities', href: 'styles-capabilities.html', key: 'capabilities' },
   { label: 'Specifications', href: 'specifications.html', key: 'specs' },
+  { label: 'About', href: 'about.html', key: 'about' },
 ];
 
 function NavBar({ active }) {
@@ -157,16 +158,17 @@ function Footer() {
           <div style={{ display: 'flex', flexDirection: 'column', alignItems: 'flex-start' }}>
             <a className="pe-foot-link" href="styles-capabilities.html">Styles &amp; Capabilities</a>
             <a className="pe-foot-link" href="specifications.html">Specifications</a>
+            <a className="pe-foot-link" href="about.html">About</a>
             <a className="pe-foot-link" href="contact.html">Contact</a>
           </div>
         </div>
 
         <div style={{ borderTop: '1px solid var(--border-inverse)' }}>
           <p style={{ color: 'var(--text-inverse-secondary)', fontSize: '0.85rem', margin: 0, padding: '1.5rem 0 0' }}>
-            JCP Registered (DD Form 2345) &middot; ITAR Registered (M23380) &middot; <a href="assets/iso-9001-certificate.pdf" target="_blank" rel="noopener" style={{ color: 'inherit', textDecoration: 'underline' }}>ISO 9001:2015 Certified (Cert. US3620)</a>
+            CAGE 13483 &middot; JCP Registered (DD Form 2345) &middot; ITAR Registered (M23380) &middot; <a href="assets/iso-9001-certificate.pdf" target="_blank" rel="noopener" style={{ color: 'inherit', textDecoration: 'underline' }}>ISO 9001:2015 Certified (Cert. US3620)</a>
           </p>
           <div style={{ display: 'flex', justifyContent: 'space-between', gap: '1rem 2rem', flexWrap: 'wrap', padding: '1.25rem 0 2rem' }}>
-            <span style={{ color: 'var(--text-inverse-secondary)', fontSize: '0.85rem' }}>&copy; 2025 Precision Electronics, Inc. All rights reserved globally.</span>
+            <span style={{ color: 'var(--text-inverse-secondary)', fontSize: '0.85rem' }}>&copy; {new Date().getFullYear()} Precision Electronics, Inc. All rights reserved globally.</span>
             <div style={{ display: 'flex', gap: '1.75rem', flexWrap: 'wrap' }}>
               <a href="#" style={{ color: 'var(--text-inverse-secondary)', fontSize: '0.85rem', textDecoration: 'underline' }}>Privacy policy</a>
               <a href="#" style={{ color: 'var(--text-inverse-secondary)', fontSize: '0.85rem', textDecoration: 'underline' }}>Terms of service</a>

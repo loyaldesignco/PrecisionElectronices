@@ -50,7 +50,7 @@ function DirectContactCard() {
       </div>
 
       <div style={{ borderTop: '1px solid var(--border-inverse)', paddingTop: 'var(--space-5)', display: 'grid', gap: 'var(--space-3)' }}>
-        {[['clock', 'Mon–Fri, 8:00am–5:00pm ET'], ['file-text', 'Send drawings & specs to info@precisionelect.com'], ['shield-check', 'ISO 9001:2015 — QAS registered']].map(([i, t]) => (
+        {[['clock', 'Mon–Fri, 8:30am–5:00pm ET'], ['file-text', 'Send drawings & specs to info@precisionelect.com'], ['shield-check', 'ISO 9001:2015 — QAS registered']].map(([i, t]) => (
           <div key={t} style={{ display: 'flex', gap: '0.75rem', alignItems: 'center', color: 'var(--text-inverse-secondary)' }}>
             <Icon name={i} size={18} color="#ffc600" style={{ flex: 'none' }} />
             <span style={{ lineHeight: 1.4 }}>{t}</span>

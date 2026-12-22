@@ -29,6 +29,7 @@ const PROCESS = [
 const QUALITY_POINTS = [
   'ISO 9001:2015 — QAS International registered firm (Cert. US3620)',
   'ITAR registered (M23380) and JCP registered (DD Form 2345)',
+  'CAGE Code 13483 — U.S. Government supplier identification',
   'First-article inspection and full lot traceability',
   '100% electrical test coverage before shipment',
   'MIL-STD environmental and electrical testing',
