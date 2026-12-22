@@ -19,13 +19,7 @@ function HomeHero() {
             <a className="pe-cert-chip" href="assets/iso-9001-certificate.pdf" target="_blank" rel="noopener"><img src="assets/iso-9001-2015.png" alt="ISO 9001:2015 QAS International Registered Firm — Certificate No. US3620" /></a>
             <span className="pe-cert-chip"><img src="assets/cert-itar.png" alt="ITAR Registered — International Traffic in Arms Regulations" /></span>
             <span className="pe-cert-chip"><img src="assets/cert-cmmc.png" alt="CMMC — Cybersecurity Maturity Model Certification Compliance" /></span>
-            <span className="pe-cert-chip" role="img" aria-label="JCP Registered — Joint Certification Program, DD Form 2345" style={{ minWidth: 92 }}>
-              <span style={{ display: 'flex', flexDirection: 'column', alignItems: 'center', justifyContent: 'center', textAlign: 'center', lineHeight: 1.04 }}>
-                <span style={{ fontFamily: 'var(--font-heading)', fontWeight: 700, fontSize: '1.7rem', color: '#1b3153', letterSpacing: '0.02em' }}>JCP</span>
-                <span style={{ fontFamily: 'var(--font-heading)', fontWeight: 600, fontSize: '0.6rem', letterSpacing: '0.16em', color: '#1b3153', textTransform: 'uppercase', marginTop: '0.25rem' }}>Registered</span>
-                <span style={{ fontFamily: 'var(--font-body)', fontWeight: 400, fontSize: '0.52rem', letterSpacing: '0.05em', color: '#5b6b82', textTransform: 'uppercase', marginTop: '0.18rem' }}>DD Form 2345</span>
-              </span>
-            </span>
+            <span className="pe-cert-chip"><img src="assets/cert-jcp.png" alt="JCP — Joint Certification Program Approved (DD Form 2345)" /></span>
           </div>
         </div>
       </div>
