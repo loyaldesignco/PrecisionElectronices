@@ -16,7 +16,7 @@ function HomeHero() {
             Precision Electronics, Inc. has been a source for a wide variety of custom magnetics since 1959.
           </p>
           <div className="pe-cert-strip">
-            <a className="pe-cert-chip" href="assets/iso-9001-certificate.pdf" target="_blank" rel="noopener"><img src="assets/iso-9001-qas.jpg" alt="ISO 9001:2015 QAS International Registered Firm — Certificate No. US3620" /></a>
+            <a className="pe-cert-chip" href="assets/iso-9001-certificate.pdf" target="_blank" rel="noopener"><img src="assets/iso-9001-2015.png" alt="ISO 9001:2015 QAS International Registered Firm — Certificate No. US3620" /></a>
             <span className="pe-cert-chip"><img src="assets/cert-itar.png" alt="ITAR Registered — International Traffic in Arms Regulations" /></span>
             <span className="pe-cert-chip"><img src="assets/cert-cmmc.png" alt="CMMC — Cybersecurity Maturity Model Certification Compliance" /></span>
             <span className="pe-cert-chip" role="img" aria-label="JCP Registered — Joint Certification Program, DD Form 2345" style={{ minWidth: 92 }}>
