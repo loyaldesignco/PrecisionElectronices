@@ -170,9 +170,8 @@ function Footer() {
           <div style={{ display: 'flex', justifyContent: 'space-between', gap: '1rem 2rem', flexWrap: 'wrap', padding: '1.25rem 0 2rem' }}>
             <span style={{ color: 'var(--text-inverse-secondary)', fontSize: '0.85rem' }}>&copy; {new Date().getFullYear()} Precision Electronics, Inc. All rights reserved globally.</span>
             <div style={{ display: 'flex', gap: '1.75rem', flexWrap: 'wrap' }}>
-              <a href="#" style={{ color: 'var(--text-inverse-secondary)', fontSize: '0.85rem', textDecoration: 'underline' }}>Privacy policy</a>
-              <a href="#" style={{ color: 'var(--text-inverse-secondary)', fontSize: '0.85rem', textDecoration: 'underline' }}>Terms of service</a>
-              <a href="#" style={{ color: 'var(--text-inverse-secondary)', fontSize: '0.85rem', textDecoration: 'underline' }}>Cookie settings</a>
+              <a href="privacy-policy.html" style={{ color: 'var(--text-inverse-secondary)', fontSize: '0.85rem', textDecoration: 'underline' }}>Privacy policy</a>
+              <a href="terms-of-service.html" style={{ color: 'var(--text-inverse-secondary)', fontSize: '0.85rem', textDecoration: 'underline' }}>Terms of service</a>
             </div>
           </div>
         </div>
